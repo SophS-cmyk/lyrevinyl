@@ -1,0 +1,51 @@
+html { background: rgb(255, 255, 255);}
+
+img {
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+@media (max-width:768px) {
+    h1 {font-size: 28px;
+    padding:0.75rem;}
+    ul {font-size:18px;}
+    body {font-size: 16px;
+    padding: 0.1rem;}
+    h2 {font-size:35px;}
+    h3 {font-size:28px;}
+}
+
+@media (max-width:480px) {
+    h1 {font-size:24px;
+    padding:0.5rem;}
+    ul {font-size:16px;
+    padding-left:1rem;}
+    ul li {margin-bottom:0.5rem; 
+    display:block;
+margin:0.5rem 0;}
+    body {font-size:14px;}
+    h2 {font-size:28px;}
+    h3 {font-size:22px;}
+}
+
+h1 {background-image: url("floral-bg.jpg");
+    margin: 0 auto;
+    padding: 1rem;
+    font-size: 35px;
+    text-align: left;
+    font-family: 'Times New Roman'
+}
+ul {font-family: 'Calibri Light', 'Arial Narrow';
+font-size: 20px;
+text-align:left}
+body {text-align:center;
+font-family: 'Calibri Light', 'Arial Narrow'}
+
+body {font-size: 18px}
+
+h2 {font-family: 'Times New Roman';
+font-size: 45px}
+
+h3 {font-family: 'Times New Roman';
+font-size: 35px}

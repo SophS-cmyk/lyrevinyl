@@ -1,0 +1,24 @@
+<!doctype html lang="en">
+<head>
+<link rel="stylesheet" href="styles.css">
+<title>A page with a contact form.</title>
+<meta name="description" content="Form page for a website for vinyl records">
+<meta name="keywords" content="vinyl records, records, record, vinyl record, vintage records">
+</head>
+<h1>lyrevinyl.com</h1>
+<ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="aboutme.html">About Us</a></li>
+     <li><a href="formpage.html">Contact Us</a></li>
+     <li><a href="storepage.html">Shop Records</a></li> <br>
+
+     <p>Contact us using the form below! We'd be happy to hear from you!</p> 
+
+<form action="welcome.php" method="POST">
+   <label for="firstname"> First Name: </label><input type="text" id="firstname" name="firstname" required><br>
+<label for="lastname">Last Name: </label><input type="text" id="lastname" name="lastname" required>><br>
+   <label for="email"> E-mail: </label><input type="text" id="email" name="email" required> <br>
+    <label for="Message"> Message: </label><input type="text" id="message" name="message" rows="5" required><br>
+    <input type="submit" value="Send Message">
+</form>
+</ul>
